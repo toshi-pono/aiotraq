@@ -2,17 +2,15 @@
 
 ## 0.3.1
 
-- 3パッケージとも Python 3.11 以上に対応します。
-
 ### 📖 Documentation
 
-- TypeScript 7.0.2 に更新し、Docusaurus の `@site/*` エイリアス設定を対応させました。 [#113](https://github.com/toshi-pono/aiotraq/pull/113) · [#121](https://github.com/toshi-pono/aiotraq/pull/121)
+- Upgrade the documentation to TypeScript 7.0.2 and update Docusaurus's `@site/*` path alias. [#113](https://github.com/toshi-pono/aiotraq/pull/113) · [#121](https://github.com/toshi-pono/aiotraq/pull/121)
 
 ### Other Changes 🛠
 
-- `aiotraq` が HTTPX 0.28 / 0.29 と python-dateutil 4 を許容するよう依存条件を拡張しました。 [#121](https://github.com/toshi-pono/aiotraq/pull/121) · [#129](https://github.com/toshi-pono/aiotraq/pull/129)
-- `aiotraq-message` が HTTPX 0.28 と tabulate 0.10 を許容するよう依存条件を拡張しました。Pydantic、FastAPI、certifi、PyYAML などのロックも更新しました。 [#121](https://github.com/toshi-pono/aiotraq/pull/121) · [#129](https://github.com/toshi-pono/aiotraq/pull/129)
-- API 生成ツールを openapi-python-client 0.30.0、開発ツールを mypy 2.4.1 と Ruff 0.17.6 に更新しました。Bot と Message の型注釈やインポートを整理し、GitHub Actions の依存アクションも更新しました。 [#112](https://github.com/toshi-pono/aiotraq/pull/112) · [#121](https://github.com/toshi-pono/aiotraq/pull/121) · [#129](https://github.com/toshi-pono/aiotraq/pull/129)
+- Allow HTTPX 0.28 and 0.29 and python-dateutil 4 in `aiotraq`. [#121](https://github.com/toshi-pono/aiotraq/pull/121) · [#129](https://github.com/toshi-pono/aiotraq/pull/129)
+- Allow HTTPX 0.28 and tabulate 0.10 in `aiotraq-message`. Update locked versions of Pydantic, FastAPI, certifi, and PyYAML. [#121](https://github.com/toshi-pono/aiotraq/pull/121) · [#129](https://github.com/toshi-pono/aiotraq/pull/129)
+- Upgrade openapi-python-client to 0.30.0, mypy to 2.4.1, and Ruff to 0.17.6. Update type annotations and imports in Bot and Message and refresh GitHub Actions dependencies. [#112](https://github.com/toshi-pono/aiotraq/pull/112) · [#121](https://github.com/toshi-pono/aiotraq/pull/121) · [#129](https://github.com/toshi-pono/aiotraq/pull/129)
 
 [**Full Changelog**](https://github.com/toshi-pono/aiotraq/compare/0.3.0...0.3.1)
 

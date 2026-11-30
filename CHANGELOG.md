@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.2.7 (`v0.2`)
+
+- 0.2 系列のメンテナンスリリースです。`aiotraq` は Python 3.8 以上、`aiotraq-bot` と `aiotraq-message` は Python 3.10 以上に対応します。
+
+### 📖 Documentation
+
+- webpack 5.113.0、Algolia クライアント群、Babel の変換プラグインなど、ドキュメントのビルド依存関係を更新しました。 [#124](https://github.com/toshi-pono/aiotraq/pull/124) · [#125](https://github.com/toshi-pono/aiotraq/pull/125) · [#126](https://github.com/toshi-pono/aiotraq/pull/126) · [#127](https://github.com/toshi-pono/aiotraq/pull/127) · [#128](https://github.com/toshi-pono/aiotraq/pull/128)
+
+### Other Changes 🛠
+
+- Poetry のロックを更新しました。主な更新は certifi 2026.11.20、Pydantic 2.14.4、PyYAML 6.0.4、exceptiongroup 1.3.2 です。Bot と Message の個別ロックでは FastAPI 0.162.5 と Starlette 1.7.0 に解決されます。この更新は開発・検証用のロックファイルに適用されます。 [#130](https://github.com/toshi-pono/aiotraq/pull/130)
+- GitHub Actions のチェックアウト、ビルド成果物、ドキュメント検証・公開に使う依存アクションを更新しました。 [#114](https://github.com/toshi-pono/aiotraq/pull/114)
+
+旧 Python 環境で残る AnyIO と Pillow の既知の問題は、0.2 系列のセキュリティ情報を参照してください。 [SECURITY.md](https://github.com/toshi-pono/aiotraq/blob/0.2.7/SECURITY.md)
+
+[**Full Changelog**](https://github.com/toshi-pono/aiotraq/compare/0.2.6...0.2.7)
+
 ## 0.3.0 — 2026-11-17
 
 - Require Python 3.11+ for API, Bot and Message packages.

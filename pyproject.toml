@@ -1,6 +1,6 @@
 [tool.poetry]
 name = "aiotraq-monorepo"
-version = "0.3.0"
+version = "0.3.1"
 description = "Async ready traQ Developper toolkit"
 authors = ["toshi00"]
 license = "MIT"

@@ -2,14 +2,14 @@
 
 [[package]]
 name = "aiotraq"
-version = "0.2.6"
+version = "0.2.7"
 description = "Async ready traQ API Client"
 optional = false
 python-versions = "<4.0,>=3.8"
 groups = ["main"]
 files = [
-    {file = "aiotraq-0.2.6-py3-none-any.whl", hash = "sha256:478ee46929b5bedc86a17877bbdb0d01d8f57775f5acc1dd5e792100d59e24ae"},
-    {file = "aiotraq-0.2.6.tar.gz", hash = "sha256:6dceb2336388485eedd08314e293015a4fc76d1742f398cfe38efa0b761d93d8"},
+    {file = "aiotraq-0.2.7-py3-none-any.whl", hash = "sha256:401e8c2c1c596ac62871c293b72e6c1996f41c80b7ba2c7e0c9a6fde9270cb17"},
+    {file = "aiotraq-0.2.7.tar.gz", hash = "sha256:0cc7b6130609e3e5e075ac5de3945c6bde93d6a41e7f84450de065c37219e9a1"},
 ]
 
 [package.dependencies]
@@ -23,14 +23,14 @@ python-dateutil = ">=2.8.0,<3.0.0"
 
 [[package]]
 name = "aiotraq-bot"
-version = "0.2.6"
+version = "0.2.7"
 description = "Async ready traQ Bot library"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "aiotraq_bot-0.2.6-py3-none-any.whl", hash = "sha256:8acadb93a4cbbd31ae4a0e6bb0dad90b45b8bd2819302b1ea55c329dc5bd2b20"},
-    {file = "aiotraq_bot-0.2.6.tar.gz", hash = "sha256:e743fde70be7a9f47764db09f7dff637cfecd77be715d1ebbf1a6a3be2bf8751"},
+    {file = "aiotraq_bot-0.2.7-py3-none-any.whl", hash = "sha256:7757445ed32a20b535310c933164473aa82e4df1010bb4f3a00ca6f394329204"},
+    {file = "aiotraq_bot-0.2.7.tar.gz", hash = "sha256:219617a419ae5bdf47d5b30bee9b34cf5b4591b9652140ee435c0011be70a949"},
 ]
 
 [package.dependencies]
@@ -359,14 +359,14 @@ zstd = ["zstandard (>=0.18.0)"]
 
 [[package]]
 name = "idna"
-version = "3.20"
+version = "3.21"
 description = "Internationalized Domain Names in Applications (IDNA)"
 optional = false
-python-versions = ">=3.9"
+python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "idna-3.20-py3-none-any.whl", hash = "sha256:ab7ae7122974553370f0bdb919e1a960b2cd1bc1ef0276416d896db81c14582c"},
-    {file = "idna-3.20.tar.gz", hash = "sha256:a7db850025b95ded1eae8a46181a1a6c56c92c96f0e2b005d9ff8dc0210cab44"},
+    {file = "idna-3.21-py3-none-any.whl", hash = "sha256:387ab0bbea1ee7a196ea5b24eb007bad0242cc3127fe96713939942bc9e720d7"},
+    {file = "idna-3.21.tar.gz", hash = "sha256:13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"},
 ]
 
 [package.extras]
@@ -719,14 +719,14 @@ files = [
 
 [[package]]
 name = "opentelemetry-api"
-version = "1.45.2"
+version = "1.46.1"
 description = "OpenTelemetry Python API"
 optional = false
 python-versions = ">=3.10"
 groups = ["main"]
 files = [
-    {file = "opentelemetry_api-1.45.2-py3-none-any.whl", hash = "sha256:2cbd737377e710ee740d261c94e93fa0f08e6d037c18f17513cc0a2d94479a34"},
-    {file = "opentelemetry_api-1.45.2.tar.gz", hash = "sha256:d7b0008e21e5fd61cbe7a7f34ca3b6905a78ab677d9bc395e299359c75cda6b4"},
+    {file = "opentelemetry_api-1.46.1-py3-none-any.whl", hash = "sha256:d1250d198381c8e55dc42239e073a9c413cd4149281419971ab766f9e8e2e4b5"},
+    {file = "opentelemetry_api-1.46.1.tar.gz", hash = "sha256:070965952c8c5c5fe4784b19c1a413aaa9d4f9e0651bc3cbac4aa8a74888acd9"},
 ]
 
 [package.dependencies]

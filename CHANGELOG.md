@@ -1,5 +1,21 @@
 # Changelog
 
+## 0.2.8 (`v0.2`)
+
+Maintenance release for the 0.2 series. `aiotraq` continues to support Python 3.8 and later. `aiotraq-bot` and `aiotraq-message` continue to support Python 3.10 and later.
+
+### 📖 Documentation
+
+- Update the documentation build dependencies, including Babel, cross-spawn 7.1.2, css-what 8.1.0, and websocket-driver 0.8.3. Add integration tests for CSS selector matching in Cheerio and WebSocket upgrade detection in SockJS. [#149](https://github.com/toshi-pono/aiotraq/pull/149) · [#152](https://github.com/toshi-pono/aiotraq/pull/152)
+
+### Other Changes 🛠
+
+- Refresh the Poetry lockfiles used for development and validation. Updates include idna 3.22, OpenTelemetry API 1.46.2, PyYAML 6.0.5, uvloop 0.24.0, and the python-dateutil type stubs. The published packages retain their existing dependency ranges. [#145](https://github.com/toshi-pono/aiotraq/pull/145) · [#151](https://github.com/toshi-pono/aiotraq/pull/151)
+
+For known issues with AnyIO on Python 3.8 and 3.9 and Pillow on Python 3.10, see the [security notes for the 0.2 series](https://github.com/toshi-pono/aiotraq/blob/0.2.8/SECURITY.md).
+
+[**Full Changelog**](https://github.com/toshi-pono/aiotraq/compare/0.2.7...0.2.8)
+
 ## 0.2.7 (`v0.2`)
 
 Maintenance release for the 0.2 series. `aiotraq` supports Python 3.8 and later. `aiotraq-bot` and `aiotraq-message` support Python 3.10 and later.

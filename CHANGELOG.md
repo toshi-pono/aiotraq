@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.3.2
+
+`aiotraq-message` now accepts HTTPX 0.29. The minimum supported version remains 0.27.2. [#150](https://github.com/toshi-pono/aiotraq/pull/150)
+
+### 📖 Documentation
+
+- Address security advisories in the documentation build by upgrading cross-spawn to 7.1.2, css-what to 8.1.0, websocket-driver to 0.8.3, and Terser to 5.51.4. Add integration tests for CSS selector matching in Cheerio and WebSocket upgrade detection in SockJS. [#140](https://github.com/toshi-pono/aiotraq/pull/140) · [#153](https://github.com/toshi-pono/aiotraq/pull/153)
+
+### Other Changes 🛠
+
+- Refresh the Poetry lockfiles used for development and validation. Updates include FastAPI 0.168.3, Uvicorn 0.58.0, pandas 3.1.2, idna 3.22, and PyYAML 6.0.5. [#150](https://github.com/toshi-pono/aiotraq/pull/150)
+- Upgrade mypy to 2.5.0 and Ruff to 0.17.8, and update the python-dateutil type stubs. [#142](https://github.com/toshi-pono/aiotraq/pull/142) · [#143](https://github.com/toshi-pono/aiotraq/pull/143) · [#150](https://github.com/toshi-pono/aiotraq/pull/150)
+
+[**Full Changelog**](https://github.com/toshi-pono/aiotraq/compare/0.3.1...0.3.2)
+
 ## 0.3.1
 
 ### 📖 Documentation

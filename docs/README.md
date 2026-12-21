@@ -40,6 +40,8 @@ Docusaurus 3.10.2 still constrains several transitive dependencies below their p
 | `@docusaurus/core` | `tinypool ^2.1.2` | Static rendering through the worker pool |
 | `copy-webpack-plugin`, `css-minimizer-webpack-plugin` | `serialize-javascript ^7.1.3` | Production asset copying and CSS minimization |
 | `sockjs` | `uuid ^11.1.1` | CommonJS `v4()` API used by SockJS |
+| `sockjs` | `websocket-driver ^0.8.3` | WebSocket upgrade detection via Faye |
+| `css-select`, `cheerio-select`, `svgo` | `css-what ^8.1.0` | Cheerio selector matching and production build |
 
 These dependencies require newer Node.js versions; this site uses Node.js 22 or newer. Remove each override when its parent accepts the patched version, then rerun the complete validation commands. Do not replace them with a blanket audit ignore.
 

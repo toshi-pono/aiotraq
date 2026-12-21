@@ -47,3 +47,16 @@ test('SockJS can use the CommonJS uuid.v4 API', () => {
   assert.match(parentRequire('uuid').v4(), /^[0-9a-f]{8}-[0-9a-f]{4}-4[0-9a-f]{3}-[89ab][0-9a-f]{3}-[0-9a-f]{12}$/);
   assert.equal(typeof require('sockjs').createServer().installHandlers, 'function');
 });
+
+test('SockJS recognizes a WebSocket upgrade through Faye', () => {
+  const parentRequire = createRequire(require.resolve('sockjs'));
+  const WebSocket = parentRequire('faye-websocket');
+  const headers = { connection: 'Upgrade', upgrade: 'websocket' };
+  assert.equal(WebSocket.isWebSocket({ method: 'GET', headers }), true);
+  assert.equal(WebSocket.isWebSocket({ method: 'GET', headers: {} }), false);
+});
+
+test('Cheerio resolves compound selectors with the overridden CSS parser', () => {
+  const $ = require('cheerio').load('<ul><li>first</li><li class="item">second</li></ul>');
+  assert.equal($('ul > li.item:nth-child(2)').text(), 'second');
+});

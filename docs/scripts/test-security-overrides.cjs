@@ -60,3 +60,9 @@ test('Cheerio resolves compound selectors with the overridden CSS parser', () =>
   const $ = require('cheerio').load('<ul><li>first</li><li class="item">second</li></ul>');
   assert.equal($('ul > li.item:nth-child(2)').text(), 'second');
 });
+
+test('Cheerio parses, traverses and serializes HTML with parse5 and domutils', () => {
+  const $ = require('cheerio').load('<section><p>A &amp; B</p></section>');
+  assert.equal($('section').find('p').text(), 'A & B');
+  assert.equal($('section').html(), '<p>A &amp; B</p>');
+});

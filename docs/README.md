@@ -2,7 +2,7 @@
 
 This website is built using [Docusaurus](https://docusaurus.io/), a modern static website generator.
 
-Node.js 22 or newer is required. CI uses Node.js 22.
+Node.js 22.13 or newer is required. CI uses Node.js 22.
 
 ### Installation
 
@@ -33,7 +33,7 @@ The withdrawn `deepmerge` advisory [GHSA-gcqx-w48m-w2h4](https://github.com/advi
 
 ### Temporary security overrides
 
-Docusaurus 3.10.2 still constrains several transitive dependencies below their patched major versions. `package.json` applies overrides only beneath the affected parents:
+Docusaurus 3.10.2 still constrains several transitive dependencies below their patched major versions. The following overrides in `package.json` keep the documentation build compatible with patched versions.
 
 | Parent | Patched dependency | Compatibility checked |
 | --- | --- | --- |
@@ -42,8 +42,12 @@ Docusaurus 3.10.2 still constrains several transitive dependencies below their p
 | `sockjs` | `uuid ^11.1.1` | CommonJS `v4()` API used by SockJS |
 | `sockjs` | `websocket-driver ^0.8.3` | WebSocket upgrade detection via Faye |
 | `css-select`, `cheerio-select`, `svgo` | `css-what ^8.1.0` | Cheerio selector matching and production build |
+| `cheerio`, `parse5-htmlparser2-tree-adapter` | `parse5 ^8.1.1` | Parsing and serializing HTML with Cheerio |
+| `css-select`, `cheerio-select`, `cheerio`, `htmlparser2` | `domutils ^4.1.0` via `compat/domutils` | Traversing HTML and matching selectors |
 
-These dependencies require newer Node.js versions; this site uses Node.js 22 or newer. Remove each override when its parent accepts the patched version, then rerun the complete validation commands. Do not replace them with a blanket audit ignore.
+The local adapter re-exports `isTag` from `domhandler` for consumers that still expect it on `domutils`. Remove the adapter and the corresponding overrides once those consumers support domutils 4 directly. Use Node.js 22.13 or newer to load these ES modules from CommonJS.
+
+Remove each override when its parent accepts the patched version, then rerun the complete validation commands. Do not replace them with a blanket audit ignore.
 
 ### Build
 

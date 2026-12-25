@@ -28,6 +28,7 @@
     "@docusaurus/module-type-aliases": "3.10.2",
     "@docusaurus/tsconfig": "3.10.2",
     "@docusaurus/types": "3.10.2",
+    "domutils": "file:compat/domutils",
     "typescript": "^6.0.3"
   },
   "browserslist": {
@@ -43,7 +44,7 @@
     ]
   },
   "engines": {
-    "node": ">=22.0"
+    "node": ">=22.13.0"
   },
   "overrides": {
     "@docusaurus/core": {
@@ -60,13 +61,22 @@
       "websocket-driver": "^0.8.3"
     },
     "css-select": {
-      "css-what": "^8.1.0"
+      "css-what": "^8.1.0",
+      "domutils": "$domutils"
     },
     "cheerio-select": {
-      "css-what": "^8.1.0"
+      "css-what": "^8.1.0",
+      "domutils": "$domutils"
     },
     "svgo": {
       "css-what": "^8.1.0"
-    }
+    },
+    "cheerio": {
+      "domutils": "$domutils"
+    },
+    "htmlparser2": {
+      "domutils": "$domutils"
+    },
+    "parse5": "^8.1.1"
   }
 }

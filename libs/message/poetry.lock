@@ -2,14 +2,14 @@
 
 [[package]]
 name = "aiotraq"
-version = "0.3.1"
+version = "0.3.2"
 description = "Async ready traQ API Client"
 optional = false
 python-versions = "<4.0,>=3.11"
 groups = ["main"]
 files = [
-    {file = "aiotraq-0.3.1-py3-none-any.whl", hash = "sha256:3dbb85f717ca1aab366b0f52d6f0eaa85f8bd159f6103912a56bb5e42ab56e5a"},
-    {file = "aiotraq-0.3.1.tar.gz", hash = "sha256:ee149a679fa31c94b14d64654960abfa467311d042b15996c5a9a51462fc383c"},
+    {file = "aiotraq-0.3.2-py3-none-any.whl", hash = "sha256:d2059a0defcd08bf027cb7eeec277b83f26a1e9430951d524dca361b3744ac0b"},
+    {file = "aiotraq-0.3.2.tar.gz", hash = "sha256:92129815d760d7f8062089acd71fdab6b3c18e6c686b8facb8defcb86765bb54"},
 ]
 
 [package.dependencies]
@@ -23,14 +23,14 @@ python-dateutil = ">=2.8,<5.0"
 
 [[package]]
 name = "aiotraq-bot"
-version = "0.3.1"
+version = "0.3.2"
 description = "Async ready traQ Bot library"
 optional = false
 python-versions = "<4.0,>=3.11"
 groups = ["main"]
 files = [
-    {file = "aiotraq_bot-0.3.1-py3-none-any.whl", hash = "sha256:10b0f0bcb25f4af149b5a325a38b77ceb4801a4ab3695ab1c193edc4d25bc30e"},
-    {file = "aiotraq_bot-0.3.1.tar.gz", hash = "sha256:c11a484eac13e814dea8c6188dc5cff3125ba47fef1a80926d36b6ea2689324f"},
+    {file = "aiotraq_bot-0.3.2-py3-none-any.whl", hash = "sha256:67672388bf3be23efe5fac05b27f5ebdd6d0f4d8ade5261f7c696d5d9dafaa09"},
+    {file = "aiotraq_bot-0.3.2.tar.gz", hash = "sha256:6ae9e34d3b1f129380b86282fa66286409d47cc57b00dc4eb6100bc5e086c35a"},
 ]
 
 [package.dependencies]
@@ -192,14 +192,14 @@ files = [
 
 [[package]]
 name = "fastapi"
-version = "0.168.3"
+version = "0.168.4"
 description = "FastAPI framework, high performance, easy to learn, fast to code, ready for production"
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "fastapi-0.168.3-py3-none-any.whl", hash = "sha256:8e53f25ff06f116f30b2478938bce798b8456b2c0ae0d3ef91939ae423226fcb"},
-    {file = "fastapi-0.168.3.tar.gz", hash = "sha256:cf94ae7ed632d1aefcd67c57367eef87550e553be913298775648f731fcc6c02"},
+    {file = "fastapi-0.168.4-py3-none-any.whl", hash = "sha256:93a769d406576581ac037d6f4b6a16f065b6a010f4749175a11a20506cafaf66"},
+    {file = "fastapi-0.168.4.tar.gz", hash = "sha256:20f79c987662b83fffef28c71b4893335f5019638e05ab99d9da7c836bed107a"},
 ]
 
 [package.dependencies]
@@ -1296,14 +1296,14 @@ files = [
 
 [[package]]
 name = "starlette"
-version = "1.10.0"
+version = "1.11.2"
 description = "The little ASGI library that shines."
 optional = false
 python-versions = ">=3.11"
 groups = ["main"]
 files = [
-    {file = "starlette-1.10.0-py3-none-any.whl", hash = "sha256:478c0ab3b4ced6e82719849c118fa406f0278a3499c1a898cd15cd31bdc38ce4"},
-    {file = "starlette-1.10.0.tar.gz", hash = "sha256:b8399098d4c1e3522734f7235dc79b1fc967f96cf139c81e0fa30479e0685f9b"},
+    {file = "starlette-1.11.2-py3-none-any.whl", hash = "sha256:90b90d0111f9dee1411d613b4a57efb31e6cd8c3f506efddd5f7b15dd32e1aa1"},
+    {file = "starlette-1.11.2.tar.gz", hash = "sha256:1b1fea89bb142be4c71d5f5570ad4f113a418c5909c5bb351a69a041a4cd89dc"},
 ]
 
 [package.dependencies]

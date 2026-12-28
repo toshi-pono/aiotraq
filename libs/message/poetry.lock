@@ -2,14 +2,14 @@
 
 [[package]]
 name = "aiotraq"
-version = "0.2.7"
+version = "0.2.8"
 description = "Async ready traQ API Client"
 optional = false
 python-versions = "<4.0,>=3.8"
 groups = ["main"]
 files = [
-    {file = "aiotraq-0.2.7-py3-none-any.whl", hash = "sha256:401e8c2c1c596ac62871c293b72e6c1996f41c80b7ba2c7e0c9a6fde9270cb17"},
-    {file = "aiotraq-0.2.7.tar.gz", hash = "sha256:0cc7b6130609e3e5e075ac5de3945c6bde93d6a41e7f84450de065c37219e9a1"},
+    {file = "aiotraq-0.2.8-py3-none-any.whl", hash = "sha256:54a6eb463ef56b9a1a6be950e4f4b7e0c0a6b15a5ccc464014453d1251332a0f"},
+    {file = "aiotraq-0.2.8.tar.gz", hash = "sha256:5f4bd90977029df8e794e29fcdee22eb1fe395c9b5969af61002e2aff3221329"},
 ]
 
 [package.dependencies]
@@ -23,14 +23,14 @@ python-dateutil = ">=2.8.0,<3.0.0"
 
 [[package]]
 name = "aiotraq-bot"
-version = "0.2.7"
+version = "0.2.8"
 description = "Async ready traQ Bot library"
 optional = false
 python-versions = "<4.0,>=3.10"
 groups = ["main"]
 files = [
-    {file = "aiotraq_bot-0.2.7-py3-none-any.whl", hash = "sha256:7757445ed32a20b535310c933164473aa82e4df1010bb4f3a00ca6f394329204"},
-    {file = "aiotraq_bot-0.2.7.tar.gz", hash = "sha256:219617a419ae5bdf47d5b30bee9b34cf5b4591b9652140ee435c0011be70a949"},
+    {file = "aiotraq_bot-0.2.8-py3-none-any.whl", hash = "sha256:77e947b05dd96de51d909f00e6bdef4e890a95d24a6224b065613603bac7cdf5"},
+    {file = "aiotraq_bot-0.2.8.tar.gz", hash = "sha256:1f25ff046ef5d5fd3851c179ff54bb28b2a4dc5c3ac1256783f7e447b0bfad47"},
 ]
 
 [package.dependencies]
